@@ -1,0 +1,116 @@
+CLINICAL REFERENCE GUIDELINES: PREVENTIVE CARE & LAB INTERPRETATION
+Document ID: CRG-2026-01 | Version: 2.4 | Effective Date: January 2026
+Note: Synthetic educational reference guide for Vertex AI RAG Engine demonstrations.
+
+================================================================================
+SECTION 1: GLYCEMIC CONTROL & DIABETES SCREENING
+================================================================================
+
+1.1 HbA1c Diagnostic Thresholds
+- Normal: Below 5.7%
+- Prediabetes: 5.7% to 6.4%
+- Diabetes Mellitus: 6.5% or higher (confirmed on repeat testing)
+
+1.2 Fasting Plasma Glucose (FPG) Thresholds
+- Normal: Below 100 mg/dL
+- Impaired Fasting Glucose (Prediabetes): 100 to 125 mg/dL
+- Diabetes Mellitus: 126 mg/dL or higher
+
+1.3 Management Protocol for Prediabetes
+- First-line intervention is structured lifestyle modification targeting 5% to 7%
+  body weight reduction when BMI is >= 25 kg/m^2.
+- Repeat HbA1c and fasting glucose every 3 to 6 months during active lifestyle
+  intervention, then annually once stabilized below 5.7%.
+- Pharmacotherapy (e.g., metformin) may be considered if HbA1c progresses above
+  6.2% despite 6 months of lifestyle changes or in patients with multiple
+  cardiometabolic risk factors.
+
+================================================================================
+SECTION 2: BLOOD PRESSURE CLASSIFICATION (AHA/ACC ALIGNED)
+================================================================================
+
+2.1 Adult Blood Pressure Categories
+- Normal: Systolic < 120 mmHg AND Diastolic < 80 mmHg
+- Elevated: Systolic 120-129 mmHg AND Diastolic < 80 mmHg
+- Stage 1 Hypertension: Systolic 130-139 mmHg OR Diastolic 80-89 mmHg
+- Stage 2 Hypertension: Systolic >= 140 mmHg OR Diastolic >= 90 mmHg
+- Hypertensive Crisis: Systolic > 180 mmHg AND/OR Diastolic > 120 mmHg
+
+2.2 Confirmation & Home Monitoring Protocol
+- Before initiating antihypertensive medication for newly elevated clinic readings
+  (140-159 / 80-99 mmHg) without end-organ damage, obtain a 2-week home blood
+  pressure log (morning and evening seated readings after 5 minutes of rest).
+- Target home blood pressure for most adults with cardiometabolic risk is
+  below 130/80 mmHg.
+
+================================================================================
+SECTION 3: FASTING LIPID PANEL INTERPRETATION
+================================================================================
+
+3.1 Triglycerides
+- Normal: Below 150 mg/dL
+- Borderline High: 150 to 199 mg/dL
+- High: 200 to 499 mg/dL
+- Very High: 500 mg/dL or higher (pancreatitis risk; urgent management)
+
+3.2 LDL Cholesterol
+- Optimal: Below 100 mg/dL
+- Near Optimal / Above Optimal: 100 to 129 mg/dL
+- Borderline High: 130 to 159 mg/dL
+- High: 160 to 189 mg/dL
+- Very High: 190 mg/dL or higher
+
+3.3 HDL Cholesterol
+- Low (Increased Risk): Below 40 mg/dL for men; below 50 mg/dL for women
+- Protective / Optimal: 60 mg/dL or higher
+
+3.4 Clinical Pattern Note: Atherogenic Dyslipidemia
+- Elevated triglycerides (>= 150 mg/dL) combined with low HDL (< 50 mg/dL in
+  women or < 40 mg/dL in men) and elevated VLDL (> 30 mg/dL) is strongly
+  associated with insulin resistance and prediabetes.
+- Primary non-pharmacologic drivers of improvement: reducing refined
+  carbohydrates and added sugars, increasing soluble fiber, omega-3 fatty acids,
+  and regular aerobic exercise.
+
+================================================================================
+SECTION 4: MICRONUTRIENT REFERENCE RANGES (VITAMIN D & VITAMIN B12)
+================================================================================
+
+4.1 Vitamin D (25-Hydroxyvitamin D)
+- Deficient: Below 20 ng/mL
+- Insufficient: 20 to 29 ng/mL
+- Sufficient / Optimal: 30 to 60 ng/mL
+- Potential Toxicity: Above 100 ng/mL
+
+Repletion Guideline for Deficiency (< 20 ng/mL):
+- Standard adult loading regimen: Vitamin D3 (cholecalciferol) 50,000 IU once
+  weekly for 8 weeks (or 4,000-5,000 IU daily for 8 weeks), taken with a
+  fat-containing meal for optimal absorption.
+- Maintenance dose after repletion: 1,000 to 2,000 IU daily.
+- Recheck serum 25-OH Vitamin D after 12 weeks.
+
+4.2 Vitamin B12 (Serum Cobalamin)
+- Deficient: Below 200 pg/mL
+- Borderline / Indeterminate: 200 to 300 pg/mL
+- Normal / Sufficient: Above 300 pg/mL (optimal functional range: 400-900 pg/mL)
+
+Repletion Guideline for Dietary Deficiency (< 200 pg/mL without neurologic deficit):
+- Oral cyanocobalamin or methylcobalamin 1,000 mcg daily for 8 to 12 weeks,
+  followed by maintenance dosing of 500 to 1,000 mcg 2-3 times per week (or
+  daily multivitamin/B12 for strict vegetarians and vegans).
+- Recheck serum B12 and CBC after 12 weeks.
+
+================================================================================
+SECTION 5: BODY MASS INDEX (BMI) CATEGORIES
+================================================================================
+
+- Underweight: Below 18.5 kg/m^2
+- Normal Weight: 18.5 to 24.9 kg/m^2
+- Overweight: 25.0 to 29.9 kg/m^2
+- Obesity Class I: 30.0 to 34.9 kg/m^2
+- Obesity Class II: 35.0 to 39.9 kg/m^2
+- Obesity Class III: 40.0 kg/m^2 or higher
+
+Note: For South Asian adults, cardiometabolic risk rises at lower BMI thresholds
+(overweight starting around 23.0 kg/m^2), making early lifestyle intervention
+especially valuable even in the 25-28 kg/m^2 range.
